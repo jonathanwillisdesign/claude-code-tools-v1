@@ -1,0 +1,9 @@
+{
+  "name": "User-Journey-Map",
+  "version": "1.0.0",
+  "description": "Create user journey maps and flow diagrams using Mermaid.js",
+  "author": "Jonny Willis",
+  "type": "skill",
+  "auto_invoke": false,
+  "tools": ["Write", "Read"]
+}

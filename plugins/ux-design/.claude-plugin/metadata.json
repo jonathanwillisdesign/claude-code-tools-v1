@@ -1,0 +1,9 @@
+{
+  "name": "UX-Design",
+  "version": "1.0.0",
+  "description": "Create user flows and information architecture",
+  "author": "Jonny Willis",
+  "type": "skill",
+  "auto_invoke": false,
+  "tools": ["Write", "Read", "Edit"]
+}

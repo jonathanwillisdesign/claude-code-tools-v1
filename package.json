@@ -1,0 +1,24 @@
+{
+  "name": "ux-ui-marketplace",
+  "version": "1.0.0",
+  "description": "Modular UX/UI design plugins for Claude",
+  "private": true,
+  "workspaces": [
+    "mcp-servers/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "install-all": "bash scripts/install-all.sh",
+    "test": "npm test --workspaces"
+  },
+  "keywords": [
+    "claude",
+    "ux",
+    "ui",
+    "design",
+    "mcp",
+    "plugins"
+  ],
+  "author": "Jonny Willis",
+  "license": "MIT"
+}

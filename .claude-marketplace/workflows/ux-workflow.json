@@ -1,0 +1,61 @@
+{
+  "workflow": {
+    "name": "UX to UI Design Workflow",
+    "version": "1.0.0",
+    "description": "Complete UX/UI design workflow from research to implementation"
+  },
+  "steps": [
+    {
+      "id": "user-research",
+      "name": "User Research",
+      "plugin": "user-research",
+      "optional": true,
+      "description": "Conduct user research, create research plans, and analyze insights from Dovetail",
+      "outputs": ["research-plan", "discussion-guide", "insights-summary"]
+    },
+    {
+      "id": "persona",
+      "name": "Persona Creation",
+      "plugin": "persona",
+      "required": true,
+      "description": "Create user personas based on research insights or business requirements",
+      "inputs": ["user-research"],
+      "outputs": ["persona-document"]
+    },
+    {
+      "id": "user-journey-map",
+      "name": "User Journey Mapping",
+      "plugin": "user-journey-map",
+      "required": true,
+      "description": "Map user journeys and flows using Mermaid.js diagrams",
+      "inputs": ["persona"],
+      "outputs": ["journey-map", "user-flows"]
+    },
+    {
+      "id": "ux-design",
+      "name": "UX Design",
+      "plugin": "ux-design",
+      "required": true,
+      "description": "Design user flows and information architecture",
+      "inputs": ["user-journey-map"],
+      "outputs": ["user-flows", "information-architecture"],
+      "notes": "Flow-first approach before IA, unless catalogue-like app (e.g., gov.uk)"
+    },
+    {
+      "id": "ui-design",
+      "name": "UI Design",
+      "plugin": "ui-design",
+      "required": true,
+      "description": "Generate production-ready, distinctive UI components and interfaces",
+      "inputs": ["ux-design"],
+      "outputs": ["ui-components", "interface-code"]
+    }
+  ],
+  "exceptions": [
+    {
+      "condition": "catalogue-app",
+      "description": "For catalogue-like applications (e.g., gov.uk), skip directly to IA without extensive flow work",
+      "modified_flow": ["persona", "ux-design", "ui-design"]
+    }
+  ]
+}

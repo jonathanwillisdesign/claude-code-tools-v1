@@ -1,0 +1,51 @@
+{
+  "marketplace": {
+    "name": "UX/UI Design Marketplace",
+    "version": "1.0.0",
+    "description": "Modular UX/UI design plugins for Claude"
+  },
+  "plugins": [
+    {
+      "id": "ui-design",
+      "type": "skill",
+      "path": "plugins/ui-design",
+      "dependencies": []
+    },
+    {
+      "id": "ux-design",
+      "type": "skill",
+      "path": "plugins/ux-design",
+      "dependencies": []
+    },
+    {
+      "id": "persona",
+      "type": "skill",
+      "path": "plugins/persona",
+      "dependencies": []
+    },
+    {
+      "id": "user-journey-map",
+      "type": "skill",
+      "path": "plugins/user-journey-map",
+      "dependencies": []
+    },
+    {
+      "id": "user-research",
+      "type": "skill",
+      "path": "plugins/user-research",
+      "dependencies": ["dovetail-mcp"]
+    },
+    {
+      "id": "workflow-state",
+      "type": "mcp",
+      "path": "mcp-servers/workflow-state",
+      "dependencies": []
+    }
+  ],
+  "workflows": [
+    {
+      "name": "ux-to-ui-workflow",
+      "steps": ["persona", "user-journey-map", "ux-design", "ui-design"]
+    }
+  ]
+}

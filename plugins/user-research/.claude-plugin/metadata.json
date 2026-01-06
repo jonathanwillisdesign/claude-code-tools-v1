@@ -1,0 +1,10 @@
+{
+  "name": "User-Research",
+  "version": "1.0.0",
+  "description": "Generate research plans, discussion guides, and analyze Dovetail insights",
+  "author": "Jonny Willis",
+  "type": "skill",
+  "auto_invoke": false,
+  "tools": ["Write", "Read"],
+  "dependencies": ["dovetail-mcp"]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Persona",
+  "version": "1.0.0",
+  "description": "Generate research-backed user personas",
+  "author": "Jonny Willis",
+  "type": "skill",
+  "auto_invoke": false,
+  "tools": ["Write", "Read", "WebSearch"]
+}
